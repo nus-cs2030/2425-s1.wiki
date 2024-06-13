@@ -2,8 +2,8 @@
 
 Depending on whether you are using a Windows or Mac machine, choose ONE of the following set-ups:
 
-- [Setup for Windows (through Scoop & mSys)](#setup-for-windows-through-scoop--msys)
-- [Setup for Mac](#setup-for-mac)
+- [Setup for Windows (using Scoop)](#setup-for-windows)
+- [Setup for Mac (using Homebrew)](#setup-for-mac)
 
 Then test your setup with `jshell`:
 
@@ -40,59 +40,19 @@ Run the following command in the PowerShell window:
 
 ```PowerShell
 scoop install git
-scoop install msys
 ```
-
-If msys fails to complete its installation, you may instead try
-
-```PowerShell
-scoop install main/msys
-```
-
-### Step 4: Install openjdk17
+### Step 4: Install openjdk21
 
 Run the following commands in the PowerShell window one at a time:
 
 ```PowerShell
 scoop bucket add java
-scoop install openjdk17
+scoop install openjdk21
 ```
 
-After all installation is completed, hit <kbd>⊞ Win</kbd> to open the Start menu, type `msys` and press enter.
+After all installation is completed, hit <kbd>⊞ Win</kbd> to open the Start menu, type `bash` and press enter.
 
-Alternatively, you may navigate to the folder
-`C\Users\your_userid\scoop\apps\msys\current` and click on
-`msys.bat`.
-
-If you are still not able to successfully execute `msys.bat`, it
-would most likely be due to your current userid containing spaces.
-You will need to create another userid with no spaces as an "alias" 
-to the current one.  In the search bar, type `cmd`, right click
-the `Command Prompt` app and select `Run as administrator`.
-
-Within the Command Prompt window, type and execute the following commands one after another.
-
-```
-c:
-cd c:\Users
-mklink /j myalias "User Id With Space"
-```
-
-You may replace `myalias` with any name that does not contain spaces.
-This will become the userid you use to navigate to `msys.bat`.
-
-Once inside the msys window, enter the following command.
-
-```
-echo "PATH=/c/Users/your_userid/scoop/apps/openjdk17/current/bin/:\$PATH" >> ~/.profile
-
-source ~/.profile
-```
-
-The above is to ensure that msys points to the correct jdk.
-YOU NEED ONLY DO THIS ONCE.
-
-To open a File Explorer Window that points to the current directory, enter the following command in msys:
+To open a File Explorer Window that points to the current directory, enter the following command in the bash window:
 
 ```
 explorer.exe .
