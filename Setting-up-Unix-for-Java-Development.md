@@ -9,7 +9,7 @@ Then test your setup with `jshell`:
 
 - [Test Setup Using JShell](#test-setup-using-jshell)
 
-## Setup for Windows (through Scoop & mSys)
+## Setup for Windows (using Scoop)
 
 ### Step 1: Search Powershell
 
@@ -62,7 +62,7 @@ Note the trailing dot at the end.
 This will be useful when you select your program for submission to
 [CodeCrunch](https://codecrunch.comp.nus.edu.sg) later.
 
-## Setup for Mac
+## Setup for Mac (using Homebrew)
 
 Since the macOS is a Unix-based operating system, there is no setup required.
 
