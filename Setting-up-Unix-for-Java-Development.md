@@ -86,12 +86,12 @@ If you have not installed Homebrew before, paste the following into your shell t
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
 ```
 
-### Step 3: Install openjdk17
+### Step 3: Install openjdk
 
 Run the following command in Terminal:
 
 ```
-brew install openjdk@17
+brew install openjdk@21
 ```
 
 If the above does not work, then most likely you have a newer Mac
@@ -99,7 +99,7 @@ machine.  In this case, run the following commands instead:
 
 ```
 /opt/homebrew/bin/brew shellenv
-brew install openjdk@17
+brew install openjdk@21
 ```
 
 To open a Finder Window that points to the current directory, enter the following command in Terminal:
@@ -120,7 +120,7 @@ at the Unix prompt (denoted as `$` below):
 
 ```
 $ jshell
-|  Welcome to JShell -- Version 17.0.2
+|  Welcome to JShell -- Version 21.0.2
 |  For an introduction type: /help intro
 
 jshell>
@@ -129,7 +129,7 @@ Enter `1 + 1` at the `jshell>` prompt.  It should return `2`.
 
 ```
 $ jshell
-|  Welcome to JShell -- Version 17.0.2
+|  Welcome to JShell -- Version 21.0.2
 |  For an introduction type: /help intro
 
 jshell> 1 + 1
@@ -142,7 +142,7 @@ Now type `/exit` to quit `jshell`:
 
 ```
 $ jshell
-|  Welcome to JShell -- Version 17.0.2
+|  Welcome to JShell -- Version 21.0.2
 |  For an introduction type: /help intro
 
 jshell> 1 + 1
