@@ -3,7 +3,6 @@
 Depending on whether you are using a Windows or Mac machine, choose ONE of the following set-ups:
 
 - [Setup for Windows (through Scoop & mSys)](#setup-for-windows-through-scoop--msys)
-- [Setup for Windows (through Windows Subsystem for Linux)](#Setup-for-Windows-through-Windows-Subsystem-for-Linux)
 - [Setup for Mac](#setup-for-mac)
 
 Then test your setup with `jshell`:
