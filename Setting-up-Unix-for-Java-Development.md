@@ -34,13 +34,22 @@ To ensure that each command is entered correctly, you may
 - copy the command above by selecting it and then hitting <kbd>Ctrl</kbd> + <kbd>C</kbd>  
 - go to the PowerShell window and paste the command above by hitting <kbd>Ctrl</kbd> + <kbd>V</kbd> . Press enter to run the command.
 
-### Step 3: Install the msys Unix environment
+### Step 3: Install Unix Tools and Editor
 
+Install the `busybox` windows binary for the set of common Unix tools.
 Run the following command in the PowerShell window: 
 
 ```PowerShell
-scoop install git
+scoop install busybox
 ```
+Install either the `vim` or `micro` editor. The latter is more user friendly.
+
+Assuming you are installing `micro`, run the following command in the PowerShell window: 
+
+```PowerShell
+scoop install micro
+```
+
 ### Step 4: Install openjdk21
 
 Run the following commands in the PowerShell window one at a time:
